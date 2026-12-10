@@ -4,7 +4,18 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Barber Shop</title>
+    <meta name="description" content="Barber Shop — Demonstração. Site para barbearia com serviços, preços e agendamento pelo WhatsApp.">
+    <title>Barber Shop — Demonstração | Barbearia em Marília-SP</title>
+
+    <!--
+      DEMONSTRAÇÃO — PERSONALIZAR PARA O PRIMEIRO CLIENTE:
+      1) Número do WhatsApp: procure por "5514999999999" neste arquivo e troque pelo número real do cliente (código do país + DDD + número, só dígitos).
+      2) Endereço: procure por "Rua Exemplo" e troque pelo endereço real; depois troque o mapa (iframe na seção #location) pelo endereço real no Google Maps.
+      3) Serviços e preços: seção #services — troque nomes e preços pelos do cliente.
+      4) Fotos: pasta images/ — troque as fotos de exemplo pelas fotos reais da barbearia, mantendo os mesmos nomes de arquivo.
+      5) E-mail e nome: procure por "Barber Shop" e "contato@barbershop-exemplo.com.br" e troque se o cliente tiver nome/e-mail próprios.
+      Todos os dados desta página são de EXEMPLO.
+    -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,9 +54,12 @@
         </header>
 
         <div class="banner">
-            <span class="slogan1">Proficionalismo e Exelência</span>
+            <span class="slogan1">Profissionalismo e Excelência</span>
             <h1>Barber Shop</h1>
             <span class="slogan2">O melhor lugar para cuidar do seu estilo</span>
+            <!-- TROCAR O NÚMERO: 5514999999999 é o número de EXEMPLO (14) 99999-9999 -->
+            <a class="btn-whatsapp" href="https://wa.me/5514999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Barber%20Shop." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <p class="demo-note">Demonstração — dados e preços de exemplo</p>
             <img src="images/much-img.png" alt="Barber Shop">
         </div>
     </section>
@@ -59,12 +73,12 @@
 
                     <div class="text">
                         <h4>Segunda-feira à Sexta-feira</h4>
-                        <span>09:00 AM - 17:00 PM</span>
+                        <span>09:00 - 19:00</span>
                     </div>
 
                     <div class="text">
                         <h4>Sábado</h4>
-                        <span>09:00 AM - 14:00 PM</span>
+                        <span>09:00 - 14:00</span>
                     </div>
 
                     <div class="text">
@@ -73,32 +87,34 @@
                     </div>
                     <br>
                     <img src="images/loc-ic.png" alt="Localização">
-                    <span>Rua da Matrix, 33</span>
+                    <!-- TROCAR O ENDEREÇO: endereço de EXEMPLO em Marília-SP -->
+                    <span>Rua Exemplo, 100 — Centro, Marília-SP</span>
                     <br>
                     <img src="images/phone-ic.png" alt="Telefone">
-                    <span>(00)99999-9999</span>
+                    <!-- TROCAR O TELEFONE: número de EXEMPLO -->
+                    <span>(14) 99999-9999</span>
                 </div>
             </div>
             <div class="experience">
                 <span>Uma história única</span>
-                <h2>52 anos de experiência</h2>
+                <h2>Tradição e cuidado em cada corte</h2>
 
                 <div class="text">
                     <div>
                         <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima quod quos pariatur maiores rerum libero accusantium nobis consequatur dolore beatae? Voluptate quisquam placeat dolor repellat qui doloribus praesentium doloremque repellendus!
+                            Aqui o atendimento é de perto: a gente escuta o que você quer, sugere o corte que combina com você e capricha nos detalhes, do acabamento à finalização.
                         </p>
 
                         <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima quod quos pariatur maiores rerum libero accusantium nobis consequatur dolore beatae? Voluptate quisquam placeat dolor repellat qui doloribus praesentium doloremque repellendus!
+                            Corte social, degradê, barba desenhada e o combo corte + barba — tudo no mesmo lugar, com horário marcado e sem espera. É só chamar no WhatsApp e garantir o seu horário.
                         </p>
 
                         <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima quod quos pariatur maiores rerum libero accusantium nobis consequatur dolore beatae? Voluptate quisquam placeat dolor repellat qui doloribus praesentium doloremque repellendus!
+                            Traga uma foto de referência se quiser: a gente reproduz o estilo que você gosta e deixa tudo registrado para a próxima visita ser ainda mais rápida.
                         </p>
                     </div>
 
-                    <img src="images/shave-brush.jpg" alt="52 anos de experiência">
+                    <img src="images/shave-brush.jpg" alt="Barbearia — cuidado com a barba e o corte">
                 </div>
             </div>
         </div>
@@ -111,25 +127,41 @@
 
             <div class="boxes">
                 <div class="box">
-                    <img src="images/classic-cut.png" alt="Classic-cut">
-                    <h4>Lorem Ipsum</h4>
+                    <img src="images/classic-cut.png" alt="Corte social">
+                    <h4>Corte Social</h4>
+                    <p class="price">R$ 35</p>
                     <img src="images/head-line-ic.png" alt="Separador">
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, id ducimus laudantium velit porro quasi sed quia, nostrum iste dolor quos voluptatibus fugiat consequatur pariatur voluptatum voluptatem consectetur, commodi a.</p>
+                    <p>Corte clássico, com acabamento na navalha e finalização com pomada. Ideal para o dia a dia e para o trabalho.</p>
                 </div>
 
                 <div class="box">
-                    <img src="images/clipper-cut.png" alt="Clipper-cut">
-                    <h4>Lorem Ipsum</h4>
+                    <img src="images/clipper-cut.png" alt="Corte degradê">
+                    <h4>Corte Degradê</h4>
+                    <p class="price">R$ 40</p>
                     <img src="images/head-line-ic.png" alt="Separador">
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, id ducimus laudantium velit porro quasi sed quia, nostrum iste dolor quos voluptatibus fugiat consequatur pariatur voluptatum voluptatem consectetur, commodi a.</p>
+                    <p>Degradê na máquina e na tesoura, com o topo do jeito que você gosta: curto, texturizado ou com volume.</p>
                 </div>
 
                 <div class="box">
-                    <img src="images/razoe-shaver.png" alt="Razoe-shaver">
-                    <h4>Lorem Ipsum</h4>
+                    <img src="images/razoe-shaver.png" alt="Barba">
+                    <h4>Barba</h4>
+                    <p class="price">R$ 25</p>
                     <img src="images/head-line-ic.png" alt="Separador">
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, id ducimus laudantium velit porro quasi sed quia, nostrum iste dolor quos voluptatibus fugiat consequatur pariatur voluptatum voluptatem consectetur, commodi a.</p>
+                    <p>Barba desenhada, alinhada e hidratada, com toalha quente e óleo finalizador.</p>
                 </div>
+            </div>
+
+            <!-- TROCAR OS PREÇOS: valores de EXEMPLO — o dono da barbearia ajusta para os preços reais dele -->
+            <div class="price-list">
+                <h3>Tabela de preços — exemplo</h3>
+                <ul>
+                    <li><span>Corte Social</span><span>R$ 35</span></li>
+                    <li><span>Corte Degradê</span><span>R$ 40</span></li>
+                    <li><span>Barba</span><span>R$ 25</span></li>
+                    <li><span>Corte + Barba</span><span>R$ 55</span></li>
+                    <li><span>Sobrancelha</span><span>R$ 15</span></li>
+                </ul>
+                <p class="demo-note">Preços de exemplo. O valor final é o da tabela da barbearia — confirme no agendamento.</p>
             </div>
         </div>
     </section>
@@ -138,38 +170,40 @@
         <div class="container">
             <h2>Faça um Agendamento</h2>
             <img src="images/heading-ic-white.png" alt="Faça um Agendamento">
+            <p class="appointment-intro">Preencha abaixo e toque em "Agendar pelo WhatsApp": sua mensagem chega pronta no WhatsApp da barbearia, sem cadastro e sem aplicativo.</p>
 
-            <form>
+            <form id="form-agendamento">
                 <div class="personal-data">
                     <div class="input-wrapper">
-                        <label>Nome</label>
-                        <input type="text" placeholder="Digite seu nome">
+                        <label for="nome">Nome</label>
+                        <input id="nome" type="text" placeholder="Digite seu nome" required>
                     </div>
                     <div class="input-wrapper">
-                        <label>E-mail</label>
-                        <input type="email" placeholder="Digite seu e-mail">
+                        <label for="telefone">Telefone</label>
+                        <input id="telefone" type="text" placeholder="Digite seu telefone">
                     </div>
                     <div class="input-wrapper">
-                        <label>Telefone</label>
-                        <input type="text" placeholder="Digite seu telefone">
-                    </div>
-                    <div class="input-wrapper">
-                        <label>Tipo de Serviços</label>
-                        <select>
-                            <option value="">Cortar cabelo</option>
-                            <option value="">Cortar cabelo/barba</option>
-                            <option value="">Pezinho</option>
-                            <option value="">Raspar</option>
+                        <label for="servico">Tipo de Serviço</label>
+                        <select id="servico">
+                            <option value="Corte Social - R$ 35">Corte Social — R$ 35</option>
+                            <option value="Corte Degradê - R$ 40">Corte Degradê — R$ 40</option>
+                            <option value="Barba - R$ 25">Barba — R$ 25</option>
+                            <option value="Corte + Barba - R$ 55">Corte + Barba — R$ 55</option>
+                            <option value="Sobrancelha - R$ 15">Sobrancelha — R$ 15</option>
                         </select>
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="data">Data preferida</label>
+                        <input id="data" type="date">
                     </div>
                 </div>
 
                 <div class="input-wrapper">
-                    <label>Mensagem</label>
-                    <textarea></textarea>
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" placeholder="Ex.: prefiro de manhã, depois das 10h"></textarea>
                 </div>
 
-                <button>Enviar</button>
+                <button type="submit">Agendar pelo WhatsApp</button>
             </form>
         </div>
     </section>
@@ -178,29 +212,30 @@
         <div class="container">
             <h2>Galeria de Fotos</h2>
             <img src="images/heading-ic.png" alt="Galeria de Fotos">
+            <p class="demo-note">Fotos de exemplo — trocar pelas fotos reais da barbearia.</p>
         </div>
 
         <div class="gallery-wrapper">
             <div>
-                <img src="./images/gallery-img1.png" alt="Galeria">
+                <img src="./images/gallery-img1.png" alt="Corte de cabelo — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img2.png" alt="Galeria">
+                <img src="./images/gallery-img2.png" alt="Corte degradê — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img3.png" alt="Galeria">
+                <img src="./images/gallery-img3.png" alt="Barba desenhada — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img4.png" alt="Galeria">
+                <img src="./images/gallery-img4.png" alt="Estilo de corte — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img5.png" alt="Galeria">
+                <img src="./images/gallery-img5.png" alt="Acabamento — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img6.png" alt="Galeria">
+                <img src="./images/gallery-img6.png" alt="Corte social — exemplo">
             </div>
             <div>
-                <img src="./images/gallery-img7.png" alt="Galeria">
+                <img src="./images/gallery-img7.png" alt="Barbearia — exemplo">
             </div>
         </div>
     </section>
@@ -214,7 +249,8 @@
                     </div>
                     <div class="text">
                         <span>Localização</span>
-                        <span>Rua da Matrix, 33</span>
+                        <!-- TROCAR O ENDEREÇO: endereço de EXEMPLO em Marília-SP -->
+                        <span>Rua Exemplo, 100 — Centro, Marília-SP</span>
                     </div>
                 </div>
 
@@ -224,7 +260,7 @@
                     </div>
                     <div class="text">
                         <span>Telefone</span>
-                        <span>(99)99999-9999</span>
+                        <span>(14) 99999-9999</span>
                     </div>
                 </div>
 
@@ -234,7 +270,7 @@
                     </div>
                     <div class="text">
                         <span>E-mail</span>
-                        <span>contato@barbershop.com</span>
+                        <span>contato@barbershop-exemplo.com.br</span>
                     </div>
                 </div>
 
@@ -244,19 +280,41 @@
                     </div>
                     <div class="text">
                         <span>Horário</span>
-                        <span>Seg. à Sex. 9am às 17pm</span>
+                        <span>Seg. à Sex. 9h às 19h — Sáb. 9h às 14h</span>
                     </div>
                 </div>
             </div>
 
             <div class="map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.075289426732!2d-46.651237900000034!3d-23.5657393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1647041715347!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <!-- TROCAR O MAPA: este mapa mostra Marília-SP de forma genérica. Para o cliente, gere o mapa do endereço real em Google Maps > Compartilhar > Incorporar um mapa e cole o iframe aqui. -->
+                <iframe src="https://www.google.com/maps?q=Mar%C3%ADlia-SP&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" title="Mapa — Marília-SP"></iframe>
             </div>
         </div>
     </section>
 
     <footer class="footer">
-        @2022 Barber Shop - Todos os direitos reservados
+        © 2026 Barber Shop — Demonstração. Preços, endereço e telefone são exemplos. Todos os direitos reservados.
     </footer>
+
+    <script>
+        // Agendamento pelo WhatsApp — sem backend e sem cadastro.
+        // TROCAR O NÚMERO: 5514999999999 é o número de EXEMPLO (14) 99999-9999.
+        document.getElementById('form-agendamento').addEventListener('submit', function (event) {
+            event.preventDefault();
+            var nome = document.getElementById('nome').value.trim();
+            var telefone = document.getElementById('telefone').value.trim();
+            var servico = document.getElementById('servico').value;
+            var data = document.getElementById('data').value;
+            var mensagem = document.getElementById('mensagem').value.trim();
+            if (!nome) { alert('Digite seu nome para agendar.'); return; }
+            var texto = 'Olá! Quero agendar um horário na Barber Shop.\n'
+                + 'Nome: ' + nome + '\n'
+                + 'Serviço: ' + servico + '\n'
+                + (data ? 'Data preferida: ' + data + '\n' : '')
+                + (telefone ? 'Meu telefone: ' + telefone + '\n' : '')
+                + (mensagem ? 'Observação: ' + mensagem : '');
+            window.open('https://wa.me/5514999999999?text=' + encodeURIComponent(texto), '_blank');
+        });
+    </script>
 </body>
 </html>
