@@ -516,3 +516,68 @@ body {
 .appointment button {
     cursor: pointer;
 }
+
+/***********
+* RESPONSIVO — celular e tablet
+* Corrige o layout fixo de desktop (1170px / 770px / 900px).
+***********/
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 1024px) {
+    .container { width: 100%; max-width: 1170px; padding: 0 20px; }
+    .gallery .gallery-wrapper { width: 100%; height: auto; }
+}
+
+@media (max-width: 768px) {
+    .container { width: 100%; padding: 0 16px; }
+
+    /* Menu: vira lista vertical, logo no topo */
+    .home { height: auto; min-height: 100vh; background-attachment: scroll; }
+    .home .header .nav ul { flex-wrap: wrap; }
+    .home .header .nav ul li { width: auto; padding: 0 8px; }
+    .home .header .nav ul li a { padding: 10px 6px; font-size: 11px; }
+    .home .header .nav ul li .logo { width: 90px; margin: 0 10px; }
+
+    /* Banner: largura fluida, título menor */
+    .home .banner { position: relative; top: auto; left: auto; width: 100%; max-width: 100%; height: auto; margin: 40px 0 60px 0; padding: 0 16px; }
+    .home .banner h1 { font-size: 56px; line-height: 1.1; }
+    .home .banner .btn-whatsapp { width: 100%; box-sizing: border-box; }
+
+    /* Sobre: empilha horários e texto */
+    .about .container { flex-direction: column; }
+    .about .timing { width: 100%; top: 0; }
+    .about .experience { width: 100%; margin: 30px 0 60px 0; }
+    .about .experience h2 { font-size: 30px; }
+    .about .experience .text { flex-direction: column; }
+
+    /* Serviços: caixas empilhadas */
+    .services { padding: 60px 0; }
+    .services h2 { font-size: 36px; }
+    .services .boxes { flex-direction: column; }
+    .services .box { margin: 15px 0; padding: 30px 20px; }
+
+    /* Agendamento: formulário empilhado */
+    .appointment { padding: 60px 0; height: auto; background-size: 180px; }
+    .appointment h2 { font-size: 36px; }
+    .appointment form { margin-top: 40px; }
+    .appointment .personal-data { flex-direction: column; }
+    .appointment .input-wrapper { margin-right: 0; margin-bottom: 15px; }
+    .appointment button { width: 100%; }
+
+    /* Galeria: 1 coluna */
+    .gallery { padding: 60px 0; }
+    .gallery h2 { font-size: 36px; }
+    .gallery .gallery-wrapper { flex-direction: column; flex-wrap: nowrap; width: 100%; height: auto; }
+    .gallery .gallery-wrapper div { width: 100%; margin: 6px 0; }
+
+    /* Localização: blocos empilhados */
+    .location { padding: 60px 0; }
+    .location .head { flex-direction: column; gap: 20px; padding: 30px 20px; }
+    .location .map iframe { height: 300px; }
+}
+
+@media (max-width: 480px) {
+    .home .banner h1 { font-size: 44px; }
+    .home .banner .slogan1 { font-size: 12px; letter-spacing: 2px; }
+    .services h2, .appointment h2, .gallery h2 { font-size: 30px; }
+}
