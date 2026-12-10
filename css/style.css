@@ -423,3 +423,96 @@ body {
     text-align: center;
     font-size: 12px;
 }
+
+/***********
+* PRODUTO — ADIÇÕES (demonstração vendável)
+* Botão de WhatsApp, preços e notas de exemplo.
+* Nada acima foi alterado: só foram acrescentadas estas regras.
+***********/
+.home .banner .btn-whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #25d366;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.home .banner .demo-note {
+    margin-top: 12px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.services .boxes {
+    flex-wrap: wrap;
+}
+
+.services .box {
+    flex: 1;
+    min-width: 240px;
+}
+
+.services .box .price {
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.services .price-list {
+    margin: 40px auto 0 auto;
+    max-width: 500px;
+    text-align: left;
+}
+
+.services .price-list h3 {
+    color: var(--color-secundary);
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.services .price-list ul {
+    list-style: none;
+}
+
+.services .price-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #d8cbb8;
+    font-size: 15px;
+}
+
+.services .price-list li span:last-child {
+    font-weight: bold;
+    color: var(--color-secundary);
+}
+
+.services .demo-note,
+.gallery .demo-note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #7a6a58;
+}
+
+.gallery .demo-note {
+    text-align: center;
+}
+
+.appointment .appointment-intro {
+    color: var(--color-primary-light);
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.appointment button {
+    cursor: pointer;
+}
